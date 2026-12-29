@@ -4,6 +4,8 @@ All notable changes to this project are recorded here. The format follows [Keep 
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-29
+
 ### Removed
 
 - The Hangul check, which held back a tool call with a syllable outside the 2,350 of KS X 1001, and its "Check Korean syllables" option (`hangul_check`) and `hooks/hangul.mjs`. Every Hangul syllable is valid UTF-8, and real Korean uses syllables outside that table (똠방각하, 샾, 쏼라쏼라, 햏자, names such as 이믜), so the check held back correct text in every tool, Write and Edit included. Wrong syllables are left to the session-start instruction to prevent, and a test now checks that all 11,172 syllables pass
@@ -32,5 +34,6 @@ All notable changes to this project are recorded here. The format follows [Keep 
 - A check that a release tag matches the plugin's version, and Dependabot updates for GitHub Actions and the site
 - GitHub Pages site and READMEs in Korean, English and Japanese, with every related upstream issue and its live state
 
-[Unreleased]: https://github.com/M1nu0x0/claude-utf8-guard/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/M1nu0x0/claude-utf8-guard/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/M1nu0x0/claude-utf8-guard/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/M1nu0x0/claude-utf8-guard/releases/tag/v0.1.0
