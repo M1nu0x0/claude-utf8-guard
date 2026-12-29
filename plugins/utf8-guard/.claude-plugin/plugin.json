@@ -1,6 +1,6 @@
 {
   "name": "utf8-guard",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Keeps Korean, Japanese and Chinese in tool calls as UTF-8 instead of \\uXXXX escapes that turn into wrong characters, holds back calls whose text looks broken, and says when the upstream bug is fixed",
   "author": {
     "name": "M1nu0x0",
